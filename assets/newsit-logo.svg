@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Newsit</title>
+  <desc id="desc">Newsit logo: a news signal and descending market line on a dark slate field.</desc>
+  <rect width="800" height="200" rx="24" fill="#101820"/>
+  <rect x="1" y="1" width="798" height="198" rx="23" stroke="#263744" stroke-width="2"/>
+  <rect x="38" y="34" width="132" height="132" rx="30" fill="#172A33" stroke="#29434C" stroke-width="2"/>
+  <path d="M68 126V74L104 108V74" stroke="#51E6BF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115 94L139 118L149 108M149 108V130H127" stroke="#FF986B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="68" cy="74" r="4" fill="#E4FFF7"/>
+  <text x="198" y="108" fill="#F7FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="750" letter-spacing="-3">Newsit<tspan fill="#51E6BF">.</tspan></text>
+  <text x="204" y="143" fill="#A5BCC5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" letter-spacing="2.3">POST-ANNOUNCEMENT MARKET STRATEGY</text>
+</svg>

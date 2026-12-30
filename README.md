@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/newsit-logo.svg" alt="Newsit" width="700">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/newsit-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/newsit-logo.svg">
+    <img src="./assets/newsit-logo.svg" width="340" alt="Newsit">
+  </picture>
 </p>
 
 <p align="center">

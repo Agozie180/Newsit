@@ -1,3 +1,16 @@
+<p align="center">
+  <img src="assets/newsit-logo.svg" alt="Newsit" width="700">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BYTEX-TRADE/bytex"><img src="https://img.shields.io/badge/BYTEX-Engine-0F766E" alt="BYTEX Engine"></a>
+  <a href="Strategy/NewsitV3.csproj"><img src="https://img.shields.io/badge/Language-C%23-239120" alt="C#"></a>
+  <a href="https://dotnet.microsoft.com/download/dotnet/10.0"><img src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&amp;logoColor=white" alt=".NET 10"></a>
+  <a href="evidence/verification.txt"><img src="https://img.shields.io/badge/Recorded%20checks-14%20passed-22863A" alt="14 recorded passing signal checks"></a>
+  <a href="result.json"><img src="https://img.shields.io/badge/Backtest-Synthetic%20fixture-137D9D" alt="Synthetic fixture backtest"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue" alt="Apache 2.0 license"></a>
+</p>
+
 # Newsit
 
 A news-driven BTC perpetual strategy built in C# using the BYTEX Engine.
